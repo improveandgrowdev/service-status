@@ -123,7 +123,7 @@
   .tr.degraded .td { background: #FEF8EC; }
   .td.service {
     padding-left: 0.9em; gap: 0.6em;
-    font-family: Fraunces, Georgia, serif; font-size: 1.3em; font-weight: 700; color: var(--ink);
+    font-size: 1.15em; font-weight: 600; color: var(--ink);
     border-left: 6px solid var(--c);
   }
   .td.service .src {
@@ -269,7 +269,7 @@
       let filler = '';
       const empty = cols - r.components.length;
       if (empty > 0) {
-        const note = r.error ? `Can't reach status page` : r.viaSnapshot ? `Checked ${ago(r.checkedAt)}` : '';
+        const note = r.error ? `Can't reach status page` : r.viaSnapshot ? 'Checked every 5 min' : '';
         filler = `<div class="td" role="cell" style="grid-column: span ${empty}"><span class="note">${esc(note)}</span></div>`;
       }
       return `<div class="tr ${r.level}" role="row">
