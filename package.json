@@ -1,0 +1,5 @@
+{
+  "name": "service-status",
+  "private": true,
+  "type": "module"
+}

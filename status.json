@@ -1,0 +1,537 @@
+{
+  "generatedAt": "2026-12-02T18:22:29.811Z",
+  "services": {
+    "clickup": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Platform",
+          "level": "operational"
+        },
+        {
+          "name": "Tasks",
+          "level": "operational"
+        },
+        {
+          "name": "Docs",
+          "level": "operational"
+        },
+        {
+          "name": "Chat",
+          "level": "operational"
+        },
+        {
+          "name": "Automations",
+          "level": "operational"
+        },
+        {
+          "name": "Notifications",
+          "level": "operational"
+        },
+        {
+          "name": "Integrations",
+          "level": "operational"
+        },
+        {
+          "name": "Public API",
+          "level": "operational"
+        },
+        {
+          "name": "Brain",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:25.338Z",
+      "error": null
+    },
+    "claude": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "claude.ai",
+          "level": "operational"
+        },
+        {
+          "name": "Console",
+          "level": "operational"
+        },
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Claude Code",
+          "level": "operational"
+        },
+        {
+          "name": "Cowork",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:25.514Z",
+      "error": null
+    },
+    "google": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Gmail",
+          "level": "operational"
+        },
+        {
+          "name": "Drive",
+          "level": "operational"
+        },
+        {
+          "name": "Docs",
+          "level": "operational"
+        },
+        {
+          "name": "Sheets",
+          "level": "operational"
+        },
+        {
+          "name": "Slides",
+          "level": "operational"
+        },
+        {
+          "name": "Calendar",
+          "level": "operational"
+        },
+        {
+          "name": "Meet",
+          "level": "operational"
+        },
+        {
+          "name": "Chat",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:25.843Z",
+      "error": null
+    },
+    "highlevel": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Contacts",
+          "level": "operational"
+        },
+        {
+          "name": "Conversations",
+          "level": "operational"
+        },
+        {
+          "name": "Calendars",
+          "level": "operational"
+        },
+        {
+          "name": "Opportunities",
+          "level": "operational"
+        },
+        {
+          "name": "Payments",
+          "level": "operational"
+        },
+        {
+          "name": "Automation",
+          "level": "operational"
+        },
+        {
+          "name": "Sites",
+          "level": "operational"
+        },
+        {
+          "name": "Reputation",
+          "level": "operational"
+        },
+        {
+          "name": "Marketing",
+          "level": "operational"
+        },
+        {
+          "name": "Agency",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:26.306Z",
+      "error": null
+    },
+    "stape": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "General",
+          "level": "operational"
+        },
+        {
+          "name": "sGTM",
+          "level": "operational"
+        },
+        {
+          "name": "Meta CAPIG",
+          "level": "operational"
+        },
+        {
+          "name": "Gateways",
+          "level": "operational"
+        },
+        {
+          "name": "Apps",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:27.031Z",
+      "error": null
+    },
+    "github": {
+      "level": "outage",
+      "components": [
+        {
+          "name": "Git",
+          "level": "operational"
+        },
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Pull Requests",
+          "level": "degraded"
+        },
+        {
+          "name": "Issues",
+          "level": "degraded"
+        },
+        {
+          "name": "Actions",
+          "level": "outage"
+        },
+        {
+          "name": "Pages",
+          "level": "operational"
+        },
+        {
+          "name": "Webhooks",
+          "level": "degraded"
+        },
+        {
+          "name": "Copilot",
+          "level": "operational"
+        }
+      ],
+      "incidents": [
+        "Incident with Webhooks and Actions"
+      ],
+      "checkedAt": "2026-12-02T18:22:27.161Z",
+      "error": null
+    },
+    "vercel": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Build & Deploy",
+          "level": "operational"
+        },
+        {
+          "name": "CDN",
+          "level": "operational"
+        },
+        {
+          "name": "Functions",
+          "level": "operational"
+        },
+        {
+          "name": "DNS",
+          "level": "operational"
+        },
+        {
+          "name": "Domains",
+          "level": "operational"
+        },
+        {
+          "name": "TLS",
+          "level": "operational"
+        },
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Dashboard",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:27.259Z",
+      "error": null
+    },
+    "neon": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Databases",
+          "level": "operational"
+        },
+        {
+          "name": "Branch Ops",
+          "level": "operational"
+        },
+        {
+          "name": "Console API",
+          "level": "operational"
+        },
+        {
+          "name": "Console",
+          "level": "operational"
+        },
+        {
+          "name": "Login",
+          "level": "operational"
+        },
+        {
+          "name": "Data API",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:27.374Z",
+      "error": null
+    },
+    "windsor": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Platform",
+          "level": "operational"
+        },
+        {
+          "name": "Onboarding",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:27.921Z",
+      "error": null
+    },
+    "marker": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "App",
+          "level": "operational"
+        },
+        {
+          "name": "Widget",
+          "level": "operational"
+        },
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Renderer",
+          "level": "operational"
+        },
+        {
+          "name": "Website",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:28.292Z",
+      "error": null
+    },
+    "onepassword": {
+      "level": "outage",
+      "components": [
+        {
+          "name": "US / Global",
+          "level": "outage"
+        },
+        {
+          "name": "Canada",
+          "level": "operational"
+        },
+        {
+          "name": "Europe",
+          "level": "operational"
+        },
+        {
+          "name": "Enterprise",
+          "level": "operational"
+        },
+        {
+          "name": "Events API and Reporting",
+          "level": "outage"
+        }
+      ],
+      "incidents": [
+        "Elevated latency and timeouts on Events API"
+      ],
+      "checkedAt": "2026-12-02T18:22:28.427Z",
+      "error": null
+    },
+    "browserbase": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Connect",
+          "level": "operational"
+        },
+        {
+          "name": "Dashboard",
+          "level": "operational"
+        },
+        {
+          "name": "Director",
+          "level": "operational"
+        },
+        {
+          "name": "Stagehand API",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:28.715Z",
+      "error": null
+    },
+    "anchor": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "Hosted sites",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:28.901Z",
+      "error": null
+    },
+    "kinsta": {
+      "level": "degraded",
+      "components": [
+        {
+          "name": "MyKinsta",
+          "level": "operational"
+        },
+        {
+          "name": "CDN",
+          "level": "operational"
+        },
+        {
+          "name": "DNS",
+          "level": "operational"
+        },
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Cloudflare",
+          "level": "operational"
+        },
+        {
+          "name": "Email",
+          "level": "operational"
+        },
+        {
+          "name": "Ashburn DC",
+          "level": "operational"
+        }
+      ],
+      "incidents": [
+        "Ashburn, VA datacenter outage"
+      ],
+      "checkedAt": "2026-12-02T18:22:29.325Z",
+      "error": null
+    },
+    "cloudflare": {
+      "level": "degraded",
+      "components": [
+        {
+          "name": "CDN",
+          "level": "operational"
+        },
+        {
+          "name": "DNS",
+          "level": "operational"
+        },
+        {
+          "name": "SSL",
+          "level": "operational"
+        },
+        {
+          "name": "Firewall",
+          "level": "operational"
+        },
+        {
+          "name": "Dashboard",
+          "level": "operational"
+        },
+        {
+          "name": "API",
+          "level": "operational"
+        },
+        {
+          "name": "Workers",
+          "level": "degraded"
+        },
+        {
+          "name": "Pages",
+          "level": "operational"
+        },
+        {
+          "name": "Registrar",
+          "level": "operational"
+        },
+        {
+          "name": "Queues",
+          "level": "degraded"
+        }
+      ],
+      "incidents": [
+        "Changes to Cloudflare Workers are not producing Event Subscription events"
+      ],
+      "checkedAt": "2026-12-02T18:22:29.519Z",
+      "error": null
+    },
+    "aws": {
+      "level": "operational",
+      "components": [
+        {
+          "name": "N. Virginia",
+          "level": "operational"
+        },
+        {
+          "name": "Ohio",
+          "level": "operational"
+        },
+        {
+          "name": "N. California",
+          "level": "operational"
+        },
+        {
+          "name": "Oregon",
+          "level": "operational"
+        },
+        {
+          "name": "Global",
+          "level": "operational"
+        }
+      ],
+      "incidents": [],
+      "checkedAt": "2026-12-02T18:22:29.809Z",
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Status | Improve &amp; Grow</title>
+<meta name="robots" content="noindex">
+<link rel="icon" id="favicon" href="assets/ig-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Improve & Grow brand tokens (improve-and-grow-brand / ig-deck-style) */
+  :root {
+    --paper: #FBFAF6;
+    --ink: #333B36;
+    --body: #434444;
+    --muted: #5E6660;
+    --green: #039247;
+    --green-dark: #027A3B;
+    --forest: #0B4A29;
+    --gold: #ED9C21;
+    --gold-ink: #A8650A;
+    --red: #DC2C27;
+    --line: #D5E3D9;
+    --mint: #EDF4EE;
+    --white: #FFFFFF;
+    --steel: #3D6E8F;   /* maintenance / notice: not a brand color, kept low-key */
+    --grey: #9AA39D;    /* unknown */
+    /* Everything scales off viewport height so all rows fit a 16:9 TV. */
+    --fs: clamp(11px, 1.45vh, 22px);
+    --pad-x: 2.4vw;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--paper);
+    color: var(--body);
+    font-family: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+    font-size: var(--fs);
+    display: flex; flex-direction: column;
+    overflow: hidden;
+  }
+  .serif { font-family: Fraunces, Georgia, serif; }
+
+  /* Status colors. --c drives dots/borders, --pill-bg/--pill-fg the pills. */
+  .operational { --c: var(--green);  --pill-bg: #CFE8D6; --pill-fg: #1E3A2A; }
+  .degraded    { --c: var(--gold);   --pill-bg: #F8E3B5; --pill-fg: #5A3B00; }
+  .outage      { --c: var(--red);    --pill-bg: var(--red); --pill-fg: var(--white); }
+  .maintenance, .notice { --c: var(--steel); --pill-bg: #D7E3EC; --pill-fg: #1F3A4D; }
+  .unknown     { --c: var(--grey);   --pill-bg: #E6E9E7; --pill-fg: var(--muted); }
+  .dot { width: 0.8em; height: 0.8em; border-radius: 50%; background: var(--c); flex: none; }
+
+  /* Three-dot motif (red, gold, green) used before kickers */
+  .dots { display: inline-flex; gap: 0.3em; margin-right: 0.6em; vertical-align: middle; }
+  .dots i { width: 0.55em; height: 0.55em; border-radius: 50%; display: block; }
+  .dots i:nth-child(1) { background: var(--red); }
+  .dots i:nth-child(2) { background: var(--gold); }
+  .dots i:nth-child(3) { background: var(--green); }
+  .kicker { font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.85em; display: inline-flex; align-items: center; }
+
+  /* Header band */
+  header {
+    background: var(--forest);
+    color: var(--white);
+    display: flex; align-items: center; gap: 2vw;
+    padding: 1.8vh var(--pad-x);
+  }
+  header .logo { height: 6.6vh; min-height: 34px; width: auto; display: block; }
+  header .divider { width: 1px; align-self: stretch; background: rgba(255,255,255,0.2); }
+  header .titles { display: flex; flex-direction: column; gap: 0.25em; }
+  header .kicker { color: var(--gold); }
+  header h1 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 2.2em; line-height: 1.05; letter-spacing: -0.01em; }
+  .clock { margin-left: auto; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .clock .time { font-family: Fraunces, Georgia, serif; font-size: 2.2em; font-weight: 600; line-height: 1.05; }
+  .clock .date { color: rgba(255,255,255,0.75); }
+
+  main { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 1.5vh; padding: 2vh var(--pad-x) 0; }
+
+  /* Overall banner */
+  .banner {
+    display: flex; align-items: center; gap: 0.8em;
+    padding: 0.75em 1.1em;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 8px solid var(--c);
+    border-radius: 12px;
+  }
+  .banner .big { font-family: Fraunces, Georgia, serif; font-size: 1.65em; font-weight: 700; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .banner .dot { width: 1.2em; height: 1.2em; }
+  .banner.outage { animation: pulse 2s ease-in-out infinite; background: #FDF1F0; }
+  .banner.degraded { background: #FEF8EC; }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--red) 22%, transparent); } }
+
+  /* Status table */
+  .table {
+    flex: 1; min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(12em, 16.5em) minmax(7.5em, 8.5em) repeat(var(--cols, 10), minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    grid-template-rows: auto;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .tr { display: contents; }
+  .th {
+    background: var(--forest); color: var(--white);
+    font-size: 0.8em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
+    padding: 0.85em 0.9em;
+  }
+  .th.comps { grid-column: 3 / -1; }
+  .td {
+    display: flex; align-items: center; min-width: 0;
+    padding: 0 0.45em;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+  }
+  .tr:nth-child(odd) .td { background: var(--mint); }
+  .tr:last-child .td { border-bottom: 0; }
+  .tr.outage .td { background: #FDF1F0; }
+  .tr.degraded .td { background: #FEF8EC; }
+  .td.service {
+    padding-left: 0.9em; gap: 0.6em;
+    font-family: Fraunces, Georgia, serif; font-size: 1.3em; font-weight: 700; color: var(--ink);
+    border-left: 6px solid var(--c);
+  }
+  .td.service span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pill {
+    display: inline-flex; align-items: center;
+    padding: 0.3em 0.8em; border-radius: 999px;
+    font-size: 0.8em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    background: var(--pill-bg); color: var(--pill-fg);
+    white-space: nowrap;
+  }
+  .comp {
+    width: 100%;
+    display: flex; align-items: center; gap: 0.45em;
+    padding: 0.45em 0.5em;
+    border-radius: 8px;
+    font-size: 0.9em;
+    color: var(--body);
+    white-space: nowrap; overflow: hidden;
+  }
+  .comp span:last-child { overflow: hidden; text-overflow: ellipsis; }
+  .comp:not(.operational) {
+    font-weight: 700;
+    background: var(--pill-bg); color: var(--pill-fg);
+  }
+  .note { color: var(--muted); font-size: 0.85em; padding-left: 0.4em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-style: italic; }
+
+  /* Active incidents */
+  .incidents {
+    display: none; flex-direction: column; gap: 0.35em;
+    background: var(--white); border: 1px solid var(--line); border-radius: 12px;
+    padding: 0.7em 1em;
+  }
+  .incidents.show { display: flex; }
+  .incidents .kicker { color: var(--green); margin-bottom: 0.2em; }
+  .incidents .item { display: flex; gap: 0.6em; align-items: center; white-space: nowrap; overflow: hidden; }
+  .incidents .item b { flex: none; color: var(--ink); }
+  .incidents .item span:last-child { overflow: hidden; text-overflow: ellipsis; }
+
+  /* Footer sits on the brand wave */
+  footer {
+    position: relative;
+    margin-top: 1.2vh;
+    height: 7.5vh; min-height: 48px;
+    background: url(assets/ig-wave.png) bottom / 100% 100% no-repeat;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
+    padding: 0 var(--pad-x) 1.2vh;
+    color: rgba(255,255,255,0.9);
+    font-size: 0.85em;
+  }
+  footer .legend { display: flex; gap: 1.4em; flex-wrap: wrap; }
+  footer .legend span { display: inline-flex; align-items: center; gap: 0.45em; }
+  footer .legend .dot { box-shadow: 0 0 0 2px rgba(255,255,255,0.35); }
+
+  /* Small screens (phone or laptop preview): scroll instead of squeezing. */
+  @media (max-width: 900px), (max-height: 500px) {
+    body { overflow: auto; height: auto; --fs: 13px; }
+    header { flex-wrap: wrap; }
+    header .divider { display: none; }
+    .table { overflow-x: auto; grid-auto-rows: 3.2em; grid-template-columns: 9em 8em repeat(var(--cols, 10), 8em); }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="assets/ig-logo-light.png" alt="Improve &amp; Grow">
+    <div class="divider"></div>
+    <div class="titles">
+      <div class="kicker"><span class="dots"><i></i><i></i><i></i></span>Tools we rely on</div>
+      <h1>Service Status</h1>
+    </div>
+    <div class="clock"><div class="time" id="time"></div><div class="date" id="date"></div></div>
+  </header>
+
+  <main>
+    <div class="banner unknown" id="banner"><span class="dot"></span><span class="big" id="bannerText">Checking services…</span></div>
+    <div class="table" id="table" role="table" aria-label="Service status"></div>
+    <section class="incidents" id="incidents" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <div class="legend">
+      <span class="operational"><span class="dot"></span>Operational</span>
+      <span class="degraded"><span class="dot"></span>Degraded</span>
+      <span class="outage"><span class="dot"></span>Outage</span>
+      <span class="maintenance"><span class="dot"></span>Maintenance</span>
+      <span class="unknown"><span class="dot"></span>Unknown</span>
+    </div>
+    <div id="updated"></div>
+  </footer>
+
+<script type="module">
+  import { SERVICES, RANK, checkService } from './services.js';
+
+  const REFRESH_MS = 60 * 1000;          // live checks every minute
+  const RELOAD_MS = 6 * 60 * 60 * 1000;   // full reload every 6h (picks up new deploys)
+  const LABEL = { operational: 'Operational', notice: 'Notice', maintenance: 'Maintenance', degraded: 'Degraded', outage: 'Outage', unknown: 'Unknown' };
+  const results = {};
+
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const ago = (iso) => {
+    if (!iso) return '';
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    return m < 1 ? 'just now' : m < 60 ? `${m} min ago` : `${Math.round(m / 60)} h ago`;
+  };
+
+  async function loadSnapshot() {
+    try {
+      const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
+      return res.ok ? (await res.json()).services || {} : {};
+    } catch { return {}; }
+  }
+
+  async function refresh() {
+    const snapshot = await loadSnapshot();
+    await Promise.all(SERVICES.map(async (s) => {
+      let r = s.browser ? await checkService(s) : null;
+      // Use the GitHub Action's 5-minute snapshot when a live check isn't possible or failed.
+      if ((!r || r.level === 'unknown') && snapshot[s.id]) r = { ...snapshot[s.id], viaSnapshot: true };
+      results[s.id] = r || { level: 'unknown', components: [], incidents: [], error: 'Waiting for first scheduled check' };
+    }));
+    render();
+  }
+
+  function render() {
+    const rows = SERVICES.map((s) => ({ s, r: results[s.id] || { level: 'unknown', components: [], incidents: [] } }));
+    const cols = Math.max(6, ...rows.map(({ r }) => r.components.length));
+    const table = document.getElementById('table');
+    table.style.setProperty('--cols', cols);
+
+    const head = `<div class="tr" role="row"><div class="th" role="columnheader">Service</div><div class="th" role="columnheader">Status</div><div class="th comps" role="columnheader">Components</div></div>`;
+    table.innerHTML = head + rows.map(({ s, r }) => {
+      const comps = r.components.map((c) =>
+        `<div class="td" role="cell"><div class="comp ${c.level}" title="${esc(c.name)}: ${LABEL[c.level]}"><span class="dot"></span><span>${esc(c.name)}</span></div></div>`).join('');
+      let filler = '';
+      const empty = cols - r.components.length;
+      if (empty > 0) {
+        const note = r.error ? `Can't reach status page` : r.viaSnapshot ? `Checked ${ago(r.checkedAt)}` : '';
+        filler = `<div class="td" role="cell" style="grid-column: span ${empty}"><span class="note">${esc(note)}</span></div>`;
+      }
+      return `<div class="tr ${r.level}" role="row">
+        <div class="td service" role="cell"><span class="dot"></span><span>${esc(s.name)}</span></div>
+        <div class="td" role="cell"><span class="pill">${LABEL[r.level]}</span></div>
+        ${comps}${filler}
+      </div>`;
+    }).join('');
+
+    // Active incidents
+    const active = rows.flatMap(({ s, r }) => (r.incidents || []).map((t) => ({ s, r, t })));
+    const box = document.getElementById('incidents');
+    box.classList.toggle('show', active.length > 0);
+    box.innerHTML = active.length
+      ? `<div class="kicker"><span class="dots"><i></i><i></i><i></i></span>Active incidents</div>` + active.slice(0, 4).map(({ s, r, t }) =>
+          `<div class="item ${r.level}"><span class="dot"></span><b>${esc(s.name)}:</b><span>${esc(t)}</span></div>`).join('')
+      : '';
+
+    // Banner and tab title
+    const problems = rows.filter(({ r }) => RANK[r.level] >= 4);
+    const worst = rows.reduce((w, { r }) => (RANK[r.level] > RANK[w] ? r.level : w), 'operational');
+    const level = problems.length ? worst
+      : rows.some(({ r }) => r.level === 'maintenance' || r.level === 'notice') ? 'maintenance'
+      : rows.every(({ r }) => r.level === 'unknown') ? 'unknown' : 'operational';
+    document.getElementById('banner').className = `banner ${level}`;
+    document.getElementById('bannerText').textContent = problems.length
+      ? `${problems.length} service${problems.length > 1 ? 's' : ''} with issues: ${problems.map(({ s }) => s.name).join(', ')}`
+      : level === 'maintenance' ? 'All systems up, maintenance in progress' : 'All systems operational';
+    document.title = problems.length ? `(${problems.length}) Service Status | Improve & Grow` : 'Service Status | Improve & Grow';
+    document.getElementById('updated').textContent = `Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}, refreshes every minute`;
+  }
+
+  function tick() {
+    const now = new Date();
+    document.getElementById('time').textContent = now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+    document.getElementById('date').textContent = now.toLocaleDateString([], { weekday: 'long', month: 'long', day: 'numeric' });
+  }
+
+  tick(); setInterval(tick, 1000);
+  refresh(); setInterval(refresh, REFRESH_MS);
+  setTimeout(() => location.reload(), RELOAD_MS);
+</script>
+</body>
+</html>
