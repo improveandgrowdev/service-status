@@ -126,7 +126,16 @@
     font-family: Fraunces, Georgia, serif; font-size: 1.3em; font-weight: 700; color: var(--ink);
     border-left: 6px solid var(--c);
   }
-  .td.service span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .td.service .src {
+    color: inherit; text-decoration: none; min-width: 0;
+    display: inline-flex; align-items: center; gap: 0.35em;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .td.service .src .ext { width: 0.6em; height: 0.6em; flex: none; color: var(--muted); opacity: 0.55; }
+  .td.service .src:hover, .td.service .src:focus-visible { color: var(--green-dark); text-decoration: underline; text-underline-offset: 0.15em; }
+  .td.service .src:hover .ext, .td.service .src:focus-visible .ext { color: var(--green-dark); opacity: 1; }
+  .incidents a.item { color: inherit; text-decoration: none; }
+  .incidents a.item:hover b, .incidents a.item:focus-visible b { color: var(--green-dark); text-decoration: underline; }
   .pill {
     display: inline-flex; align-items: center;
     padding: 0.3em 0.8em; border-radius: 999px;
@@ -264,7 +273,7 @@
         filler = `<div class="td" role="cell" style="grid-column: span ${empty}"><span class="note">${esc(note)}</span></div>`;
       }
       return `<div class="tr ${r.level}" role="row">
-        <div class="td service" role="cell"><span class="dot"></span><span>${esc(s.name)}</span></div>
+        <div class="td service" role="cell"><span class="dot"></span><a class="src" href="${esc(s.url)}" target="_blank" rel="noopener" title="Open ${esc(s.name)} status page">${esc(s.name)}<svg class="ext" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2H2v8h8V7.5M7 2h3v3M10 2 5.5 6.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
         <div class="td" role="cell"><span class="pill">${LABEL[r.level]}</span></div>
         ${comps}${filler}
       </div>`;
@@ -276,7 +285,7 @@
     box.classList.toggle('show', active.length > 0);
     box.innerHTML = active.length
       ? `<div class="kicker"><span class="dots"><i></i><i></i><i></i></span>Active incidents</div>` + active.slice(0, 4).map(({ s, r, t }) =>
-          `<div class="item ${r.level}"><span class="dot"></span><b>${esc(s.name)}:</b><span>${esc(t)}</span></div>`).join('')
+          `<a class="item ${r.level}" href="${esc(s.url)}" target="_blank" rel="noopener"><span class="dot"></span><b>${esc(s.name)}:</b><span>${esc(t)}</span></a>`).join('')
       : '';
 
     // Banner and tab title
