@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:22:29.811Z",
+  "generatedAt": "2026-12-03T19:47:39.668Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:25.338Z",
+      "checkedAt": "2026-12-03T19:47:36.451Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:25.514Z",
+      "checkedAt": "2026-12-03T19:47:36.471Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:25.843Z",
+      "checkedAt": "2026-12-03T19:47:36.497Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:26.306Z",
+      "checkedAt": "2026-12-03T19:47:37.263Z",
       "error": null
     },
     "stape": {
@@ -186,11 +186,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:27.031Z",
+      "checkedAt": "2026-12-03T19:47:38.076Z",
       "error": null
     },
     "github": {
-      "level": "outage",
+      "level": "operational",
       "components": [
         {
           "name": "Git",
@@ -202,15 +202,15 @@
         },
         {
           "name": "Pull Requests",
-          "level": "degraded"
+          "level": "operational"
         },
         {
           "name": "Issues",
-          "level": "degraded"
+          "level": "operational"
         },
         {
           "name": "Actions",
-          "level": "outage"
+          "level": "operational"
         },
         {
           "name": "Pages",
@@ -218,17 +218,15 @@
         },
         {
           "name": "Webhooks",
-          "level": "degraded"
+          "level": "operational"
         },
         {
           "name": "Copilot",
           "level": "operational"
         }
       ],
-      "incidents": [
-        "Incident with Webhooks and Actions"
-      ],
-      "checkedAt": "2026-12-02T18:22:27.161Z",
+      "incidents": [],
+      "checkedAt": "2026-12-03T19:47:38.097Z",
       "error": null
     },
     "vercel": {
@@ -268,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:27.259Z",
+      "checkedAt": "2026-12-03T19:47:38.116Z",
       "error": null
     },
     "neon": {
@@ -300,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:27.374Z",
+      "checkedAt": "2026-12-03T19:47:38.135Z",
       "error": null
     },
     "windsor": {
@@ -316,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:27.921Z",
+      "checkedAt": "2026-12-03T19:47:39.028Z",
       "error": null
     },
     "marker": {
@@ -344,15 +342,15 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:28.292Z",
+      "checkedAt": "2026-12-03T19:47:39.183Z",
       "error": null
     },
     "onepassword": {
-      "level": "outage",
+      "level": "operational",
       "components": [
         {
           "name": "US / Global",
-          "level": "outage"
+          "level": "operational"
         },
         {
           "name": "Canada",
@@ -365,16 +363,10 @@
         {
           "name": "Enterprise",
           "level": "operational"
-        },
-        {
-          "name": "Events API and Reporting",
-          "level": "outage"
         }
       ],
-      "incidents": [
-        "Elevated latency and timeouts on Events API"
-      ],
-      "checkedAt": "2026-12-02T18:22:28.427Z",
+      "incidents": [],
+      "checkedAt": "2026-12-03T19:47:39.208Z",
       "error": null
     },
     "browserbase": {
@@ -402,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:28.715Z",
+      "checkedAt": "2026-12-03T19:47:39.379Z",
       "error": null
     },
     "anchor": {
@@ -414,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:28.901Z",
+      "checkedAt": "2026-12-03T19:47:39.539Z",
       "error": null
     },
     "kinsta": {
-      "level": "degraded",
+      "level": "operational",
       "components": [
         {
           "name": "MyKinsta",
@@ -449,10 +441,8 @@
           "level": "operational"
         }
       ],
-      "incidents": [
-        "Ashburn, VA datacenter outage"
-      ],
-      "checkedAt": "2026-12-02T18:22:29.325Z",
+      "incidents": [],
+      "checkedAt": "2026-12-03T19:47:39.573Z",
       "error": null
     },
     "cloudflare": {
@@ -502,7 +492,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-02T18:22:29.519Z",
+      "checkedAt": "2026-12-03T19:47:39.643Z",
       "error": null
     },
     "aws": {
@@ -530,7 +520,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-02T18:22:29.809Z",
+      "checkedAt": "2026-12-03T19:47:39.667Z",
       "error": null
     }
   }
