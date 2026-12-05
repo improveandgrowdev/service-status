@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:31:03.511Z",
+  "generatedAt": "2026-12-05T18:21:57.507Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:30:59.432Z",
+      "checkedAt": "2026-12-05T18:21:54.675Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:30:59.531Z",
+      "checkedAt": "2026-12-05T18:21:54.772Z",
       "error": null
     },
     "google": {
@@ -110,11 +110,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:30:59.580Z",
+      "checkedAt": "2026-12-05T18:21:54.797Z",
       "error": null
     },
     "highlevel": {
-      "level": "operational",
+      "level": "degraded",
       "components": [
         {
           "name": "Contacts",
@@ -155,10 +155,16 @@
         {
           "name": "Agency",
           "level": "operational"
+        },
+        {
+          "name": "AI",
+          "level": "degraded"
         }
       ],
-      "incidents": [],
-      "checkedAt": "2026-12-05T09:31:00.238Z",
+      "incidents": [
+        "Affected: Agent Studio, AI Wrapper, AI Employees, Ask AI, Performance AI"
+      ],
+      "checkedAt": "2026-12-05T18:21:55.244Z",
       "error": null
     },
     "stape": {
@@ -186,7 +192,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:00.890Z",
+      "checkedAt": "2026-12-05T18:21:55.731Z",
       "error": null
     },
     "github": {
@@ -226,7 +232,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:01.007Z",
+      "checkedAt": "2026-12-05T18:21:55.821Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +272,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:01.172Z",
+      "checkedAt": "2026-12-05T18:21:55.950Z",
       "error": null
     },
     "neon": {
@@ -298,7 +304,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:01.454Z",
+      "checkedAt": "2026-12-05T18:21:56.107Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +320,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:01.890Z",
+      "checkedAt": "2026-12-05T18:21:56.450Z",
       "error": null
     },
     "marker": {
@@ -342,7 +348,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:01.985Z",
+      "checkedAt": "2026-12-05T18:21:56.729Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +372,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:02.189Z",
+      "checkedAt": "2026-12-05T18:21:56.841Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +400,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:02.509Z",
+      "checkedAt": "2026-12-05T18:21:57.068Z",
       "error": null
     },
     "anchor": {
@@ -406,7 +412,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:02.835Z",
+      "checkedAt": "2026-12-05T18:21:57.208Z",
       "error": null
     },
     "kinsta": {
@@ -444,7 +450,7 @@
       "incidents": [
         "Performance Issues Related to Patchstack on Newly Created Sites"
       ],
-      "checkedAt": "2026-12-05T09:31:03.074Z",
+      "checkedAt": "2026-12-05T18:21:57.363Z",
       "error": null
     },
     "cloudflare": {
@@ -494,7 +500,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-05T09:31:03.244Z",
+      "checkedAt": "2026-12-05T18:21:57.442Z",
       "error": null
     },
     "aws": {
@@ -522,7 +528,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T09:31:03.510Z",
+      "checkedAt": "2026-12-05T18:21:57.507Z",
       "error": null
     }
   }
