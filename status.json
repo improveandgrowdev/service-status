@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:21:57.507Z",
+  "generatedAt": "2026-12-06T00:18:42.021Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:54.675Z",
+      "checkedAt": "2026-12-06T00:18:38.295Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:54.772Z",
+      "checkedAt": "2026-12-06T00:18:38.351Z",
       "error": null
     },
     "google": {
@@ -110,11 +110,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:54.797Z",
+      "checkedAt": "2026-12-06T00:18:38.379Z",
       "error": null
     },
     "highlevel": {
-      "level": "degraded",
+      "level": "operational",
       "components": [
         {
           "name": "Contacts",
@@ -155,16 +155,10 @@
         {
           "name": "Agency",
           "level": "operational"
-        },
-        {
-          "name": "AI",
-          "level": "degraded"
         }
       ],
-      "incidents": [
-        "Affected: Agent Studio, AI Wrapper, AI Employees, Ask AI, Performance AI"
-      ],
-      "checkedAt": "2026-12-05T18:21:55.244Z",
+      "incidents": [],
+      "checkedAt": "2026-12-06T00:18:38.858Z",
       "error": null
     },
     "stape": {
@@ -192,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:55.731Z",
+      "checkedAt": "2026-12-06T00:18:39.320Z",
       "error": null
     },
     "github": {
@@ -232,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:55.821Z",
+      "checkedAt": "2026-12-06T00:18:39.449Z",
       "error": null
     },
     "vercel": {
@@ -272,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:55.950Z",
+      "checkedAt": "2026-12-06T00:18:39.567Z",
       "error": null
     },
     "neon": {
@@ -304,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:56.107Z",
+      "checkedAt": "2026-12-06T00:18:39.718Z",
       "error": null
     },
     "windsor": {
@@ -320,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:56.450Z",
+      "checkedAt": "2026-12-06T00:18:40.462Z",
       "error": null
     },
     "marker": {
@@ -348,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:56.729Z",
+      "checkedAt": "2026-12-06T00:18:40.763Z",
       "error": null
     },
     "onepassword": {
@@ -372,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:56.841Z",
+      "checkedAt": "2026-12-06T00:18:40.847Z",
       "error": null
     },
     "browserbase": {
@@ -400,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:57.068Z",
+      "checkedAt": "2026-12-06T00:18:41.089Z",
       "error": null
     },
     "anchor": {
@@ -412,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:57.208Z",
+      "checkedAt": "2026-12-06T00:18:41.462Z",
       "error": null
     },
     "kinsta": {
-      "level": "degraded",
+      "level": "operational",
       "components": [
         {
           "name": "MyKinsta",
@@ -447,10 +441,8 @@
           "level": "operational"
         }
       ],
-      "incidents": [
-        "Performance Issues Related to Patchstack on Newly Created Sites"
-      ],
-      "checkedAt": "2026-12-05T18:21:57.363Z",
+      "incidents": [],
+      "checkedAt": "2026-12-06T00:18:41.561Z",
       "error": null
     },
     "cloudflare": {
@@ -500,7 +492,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-05T18:21:57.442Z",
+      "checkedAt": "2026-12-06T00:18:41.735Z",
       "error": null
     },
     "aws": {
@@ -528,7 +520,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-05T18:21:57.507Z",
+      "checkedAt": "2026-12-06T00:18:42.021Z",
       "error": null
     }
   }
