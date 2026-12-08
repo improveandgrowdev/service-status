@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:45:59.260Z",
+  "generatedAt": "2026-12-08T14:56:41.097Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:54.621Z",
+      "checkedAt": "2026-12-08T14:56:37.835Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:54.733Z",
+      "checkedAt": "2026-12-08T14:56:37.869Z",
       "error": null
     },
     "google": {
@@ -110,15 +110,15 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:54.792Z",
+      "checkedAt": "2026-12-08T14:56:37.939Z",
       "error": null
     },
     "highlevel": {
-      "level": "degraded",
+      "level": "operational",
       "components": [
         {
           "name": "Contacts",
-          "level": "degraded"
+          "level": "operational"
         },
         {
           "name": "Conversations",
@@ -150,17 +150,15 @@
         },
         {
           "name": "Marketing",
-          "level": "degraded"
+          "level": "operational"
         },
         {
           "name": "Agency",
           "level": "operational"
         }
       ],
-      "incidents": [
-        "Affected: Bulk Actions, Emails"
-      ],
-      "checkedAt": "2026-12-08T03:45:55.540Z",
+      "incidents": [],
+      "checkedAt": "2026-12-08T14:56:38.618Z",
       "error": null
     },
     "stape": {
@@ -188,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:56.213Z",
+      "checkedAt": "2026-12-08T14:56:39.173Z",
       "error": null
     },
     "github": {
@@ -228,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:56.327Z",
+      "checkedAt": "2026-12-08T14:56:39.194Z",
       "error": null
     },
     "vercel": {
@@ -268,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:56.487Z",
+      "checkedAt": "2026-12-08T14:56:39.240Z",
       "error": null
     },
     "neon": {
@@ -300,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:56.637Z",
+      "checkedAt": "2026-12-08T14:56:39.290Z",
       "error": null
     },
     "windsor": {
@@ -316,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:57.484Z",
+      "checkedAt": "2026-12-08T14:56:39.730Z",
       "error": null
     },
     "marker": {
@@ -344,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:57.680Z",
+      "checkedAt": "2026-12-08T14:56:39.845Z",
       "error": null
     },
     "onepassword": {
@@ -368,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:57.910Z",
+      "checkedAt": "2026-12-08T14:56:39.903Z",
       "error": null
     },
     "browserbase": {
@@ -396,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:58.300Z",
+      "checkedAt": "2026-12-08T14:56:40.161Z",
       "error": null
     },
     "anchor": {
@@ -408,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:58.611Z",
+      "checkedAt": "2026-12-08T14:56:40.451Z",
       "error": null
     },
     "kinsta": {
-      "level": "maintenance",
+      "level": "operational",
       "components": [
         {
           "name": "MyKinsta",
@@ -441,20 +439,10 @@
         {
           "name": "Ashburn DC",
           "level": "operational"
-        },
-        {
-          "name": "Amsterdam, Netherlands data center",
-          "level": "maintenance"
-        },
-        {
-          "name": "Zürich, Switzerland data centers",
-          "level": "maintenance"
         }
       ],
-      "incidents": [
-        "Maintenance: Maintenance in the Amsterdam, Netherlands and Zürich, Switzerland data centers"
-      ],
-      "checkedAt": "2026-12-08T03:45:58.825Z",
+      "incidents": [],
+      "checkedAt": "2026-12-08T14:56:40.567Z",
       "error": null
     },
     "cloudflare": {
@@ -504,7 +492,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-08T03:45:59.022Z",
+      "checkedAt": "2026-12-08T14:56:40.912Z",
       "error": null
     },
     "aws": {
@@ -532,7 +520,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T03:45:59.259Z",
+      "checkedAt": "2026-12-08T14:56:41.096Z",
       "error": null
     }
   }
