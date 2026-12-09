@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:56:41.097Z",
+  "generatedAt": "2026-12-09T01:08:12.617Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:37.835Z",
+      "checkedAt": "2026-12-09T01:08:07.151Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:37.869Z",
+      "checkedAt": "2026-12-09T01:08:07.328Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:37.939Z",
+      "checkedAt": "2026-12-09T01:08:07.413Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:38.618Z",
+      "checkedAt": "2026-12-09T01:08:08.056Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.173Z",
+      "checkedAt": "2026-12-09T01:08:08.783Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.194Z",
+      "checkedAt": "2026-12-09T01:08:08.950Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.240Z",
+      "checkedAt": "2026-12-09T01:08:09.090Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.290Z",
+      "checkedAt": "2026-12-09T01:08:09.293Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.730Z",
+      "checkedAt": "2026-12-09T01:08:10.481Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.845Z",
+      "checkedAt": "2026-12-09T01:08:10.926Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:39.903Z",
+      "checkedAt": "2026-12-09T01:08:11.101Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:40.161Z",
+      "checkedAt": "2026-12-09T01:08:11.512Z",
       "error": null
     },
     "anchor": {
@@ -406,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:40.451Z",
+      "checkedAt": "2026-12-09T01:08:11.868Z",
       "error": null
     },
     "kinsta": {
-      "level": "operational",
+      "level": "maintenance",
       "components": [
         {
           "name": "MyKinsta",
@@ -439,10 +439,21 @@
         {
           "name": "Ashburn DC",
           "level": "operational"
+        },
+        {
+          "name": "Jerusalem, Israel data center",
+          "level": "maintenance"
+        },
+        {
+          "name": "Milan, Italy data centers",
+          "level": "maintenance"
         }
       ],
-      "incidents": [],
-      "checkedAt": "2026-12-08T14:56:40.567Z",
+      "incidents": [
+        "Maintenance: Maintenance in the Milan, Italy data center",
+        "Maintenance: Maintenance in the Jerusalem, Israel data center"
+      ],
+      "checkedAt": "2026-12-09T01:08:12.036Z",
       "error": null
     },
     "cloudflare": {
@@ -492,7 +503,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-08T14:56:40.912Z",
+      "checkedAt": "2026-12-09T01:08:12.241Z",
       "error": null
     },
     "aws": {
@@ -520,7 +531,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-08T14:56:41.096Z",
+      "checkedAt": "2026-12-09T01:08:12.617Z",
       "error": null
     }
   }
