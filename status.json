@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:15:14.935Z",
+  "generatedAt": "2026-12-15T07:43:12.772Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:10.465Z",
+      "checkedAt": "2026-12-15T07:43:08.232Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:10.547Z",
+      "checkedAt": "2026-12-15T07:43:08.323Z",
       "error": null
     },
     "google": {
@@ -110,11 +110,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:10.602Z",
+      "checkedAt": "2026-12-15T07:43:08.365Z",
       "error": null
     },
     "highlevel": {
-      "level": "outage",
+      "level": "operational",
       "components": [
         {
           "name": "Contacts",
@@ -155,16 +155,10 @@
         {
           "name": "Agency",
           "level": "operational"
-        },
-        {
-          "name": "Main Page",
-          "level": "outage"
         }
       ],
-      "incidents": [
-        "Affected: gohighlevel.com"
-      ],
-      "checkedAt": "2026-12-14T10:15:11.329Z",
+      "incidents": [],
+      "checkedAt": "2026-12-15T07:43:09.035Z",
       "error": null
     },
     "stape": {
@@ -192,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:11.912Z",
+      "checkedAt": "2026-12-15T07:43:09.875Z",
       "error": null
     },
     "github": {
@@ -232,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:11.982Z",
+      "checkedAt": "2026-12-15T07:43:09.935Z",
       "error": null
     },
     "vercel": {
@@ -272,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:12.110Z",
+      "checkedAt": "2026-12-15T07:43:10.032Z",
       "error": null
     },
     "neon": {
@@ -304,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:12.230Z",
+      "checkedAt": "2026-12-15T07:43:10.128Z",
       "error": null
     },
     "windsor": {
@@ -320,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:13.361Z",
+      "checkedAt": "2026-12-15T07:43:11.162Z",
       "error": null
     },
     "marker": {
@@ -348,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:13.674Z",
+      "checkedAt": "2026-12-15T07:43:11.347Z",
       "error": null
     },
     "onepassword": {
@@ -372,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:13.797Z",
+      "checkedAt": "2026-12-15T07:43:11.519Z",
       "error": null
     },
     "browserbase": {
@@ -400,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:14.102Z",
+      "checkedAt": "2026-12-15T07:43:11.836Z",
       "error": null
     },
     "anchor": {
@@ -412,7 +406,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:14.335Z",
+      "checkedAt": "2026-12-15T07:43:12.137Z",
       "error": null
     },
     "kinsta": {
@@ -448,7 +442,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:14.531Z",
+      "checkedAt": "2026-12-15T07:43:12.333Z",
       "error": null
     },
     "cloudflare": {
@@ -498,7 +492,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-14T10:15:14.706Z",
+      "checkedAt": "2026-12-15T07:43:12.488Z",
       "error": null
     },
     "aws": {
@@ -526,7 +520,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-14T10:15:14.934Z",
+      "checkedAt": "2026-12-15T07:43:12.771Z",
       "error": null
     }
   }
