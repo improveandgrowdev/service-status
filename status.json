@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:43:12.772Z",
+  "generatedAt": "2026-12-16T03:13:24.134Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:08.232Z",
+      "checkedAt": "2026-12-16T03:13:21.552Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:08.323Z",
+      "checkedAt": "2026-12-16T03:13:21.569Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:08.365Z",
+      "checkedAt": "2026-12-16T03:13:21.594Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:09.035Z",
+      "checkedAt": "2026-12-16T03:13:22.019Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:09.875Z",
+      "checkedAt": "2026-12-16T03:13:22.498Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:09.935Z",
+      "checkedAt": "2026-12-16T03:13:22.517Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:10.032Z",
+      "checkedAt": "2026-12-16T03:13:22.540Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:10.128Z",
+      "checkedAt": "2026-12-16T03:13:22.557Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:11.162Z",
+      "checkedAt": "2026-12-16T03:13:23.459Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:11.347Z",
+      "checkedAt": "2026-12-16T03:13:23.668Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:11.519Z",
+      "checkedAt": "2026-12-16T03:13:23.689Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:11.836Z",
+      "checkedAt": "2026-12-16T03:13:23.865Z",
       "error": null
     },
     "anchor": {
@@ -406,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:12.137Z",
+      "checkedAt": "2026-12-16T03:13:23.963Z",
       "error": null
     },
     "kinsta": {
-      "level": "operational",
+      "level": "maintenance",
       "components": [
         {
           "name": "MyKinsta",
@@ -439,10 +439,25 @@
         {
           "name": "Ashburn DC",
           "level": "operational"
+        },
+        {
+          "name": "Amsterdam, Netherlands data center",
+          "level": "maintenance"
+        },
+        {
+          "name": "Johannesburg, South Africa data center",
+          "level": "maintenance"
+        },
+        {
+          "name": "Zürich, Switzerland data centers",
+          "level": "maintenance"
         }
       ],
-      "incidents": [],
-      "checkedAt": "2026-12-15T07:43:12.333Z",
+      "incidents": [
+        "Maintenance: Maintenance in the Johannesburg, South Africa data center",
+        "Maintenance: Maintenance in the Amsterdam, Netherlands, and Zürich, Switzerland, data centers"
+      ],
+      "checkedAt": "2026-12-16T03:13:24.000Z",
       "error": null
     },
     "cloudflare": {
@@ -492,7 +507,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-15T07:43:12.488Z",
+      "checkedAt": "2026-12-16T03:13:24.109Z",
       "error": null
     },
     "aws": {
@@ -520,7 +535,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-15T07:43:12.771Z",
+      "checkedAt": "2026-12-16T03:13:24.134Z",
       "error": null
     }
   }
