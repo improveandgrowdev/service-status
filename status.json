@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:46:11.828Z",
+  "generatedAt": "2026-12-17T15:24:54.715Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:08.554Z",
+      "checkedAt": "2026-12-17T15:24:51.541Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:08.610Z",
+      "checkedAt": "2026-12-17T15:24:51.670Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:08.661Z",
+      "checkedAt": "2026-12-17T15:24:51.731Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:09.374Z",
+      "checkedAt": "2026-12-17T15:24:52.190Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.056Z",
+      "checkedAt": "2026-12-17T15:24:52.649Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.093Z",
+      "checkedAt": "2026-12-17T15:24:52.767Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.154Z",
+      "checkedAt": "2026-12-17T15:24:52.905Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.208Z",
+      "checkedAt": "2026-12-17T15:24:53.054Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.634Z",
+      "checkedAt": "2026-12-17T15:24:53.408Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.748Z",
+      "checkedAt": "2026-12-17T15:24:53.636Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:10.867Z",
+      "checkedAt": "2026-12-17T15:24:53.810Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:11.117Z",
+      "checkedAt": "2026-12-17T15:24:54.084Z",
       "error": null
     },
     "anchor": {
@@ -406,7 +406,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:11.483Z",
+      "checkedAt": "2026-12-17T15:24:54.312Z",
       "error": null
     },
     "kinsta": {
@@ -438,14 +438,10 @@
         },
         {
           "name": "Ashburn DC",
-          "level": "maintenance"
+          "level": "operational"
         },
         {
-          "name": "Bogotá, Colombia data center",
-          "level": "maintenance"
-        },
-        {
-          "name": "Monterrey, Mexico data center",
+          "name": "Melbourne, Victoria, Australia data centers",
           "level": "maintenance"
         },
         {
@@ -455,10 +451,9 @@
       ],
       "incidents": [
         "SFTP/SSH connectivity issues on sites hosted in Singapore data center",
-        "Maintenance: Maintenance in the Monterrey, Mexico data center",
-        "Maintenance: Maintenance in the Ashburn, Virginia, US and Bogotá, Colombia data centers"
+        "Maintenance: Maintenance in the Melbourne, Victoria, Australia data center"
       ],
-      "checkedAt": "2026-12-17T08:46:11.629Z",
+      "checkedAt": "2026-12-17T15:24:54.423Z",
       "error": null
     },
     "cloudflare": {
@@ -501,14 +496,19 @@
           "level": "operational"
         },
         {
+          "name": "Network",
+          "level": "degraded"
+        },
+        {
           "name": "Queues",
           "level": "degraded"
         }
       ],
       "incidents": [
+        "Network Performance Issues in Asia Pacific",
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-17T08:46:11.806Z",
+      "checkedAt": "2026-12-17T15:24:54.574Z",
       "error": null
     },
     "aws": {
@@ -536,7 +536,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T08:46:11.827Z",
+      "checkedAt": "2026-12-17T15:24:54.714Z",
       "error": null
     }
   }
