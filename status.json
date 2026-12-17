@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:30:01.331Z",
+  "generatedAt": "2026-12-17T08:46:11.828Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:58.162Z",
+      "checkedAt": "2026-12-17T08:46:08.554Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:58.284Z",
+      "checkedAt": "2026-12-17T08:46:08.610Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:58.313Z",
+      "checkedAt": "2026-12-17T08:46:08.661Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:58.788Z",
+      "checkedAt": "2026-12-17T08:46:09.374Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:59.262Z",
+      "checkedAt": "2026-12-17T08:46:10.056Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:59.337Z",
+      "checkedAt": "2026-12-17T08:46:10.093Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:59.427Z",
+      "checkedAt": "2026-12-17T08:46:10.154Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:29:59.525Z",
+      "checkedAt": "2026-12-17T08:46:10.208Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:30:00.329Z",
+      "checkedAt": "2026-12-17T08:46:10.634Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:30:00.515Z",
+      "checkedAt": "2026-12-17T08:46:10.748Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:30:00.606Z",
+      "checkedAt": "2026-12-17T08:46:10.867Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:30:00.823Z",
+      "checkedAt": "2026-12-17T08:46:11.117Z",
       "error": null
     },
     "anchor": {
@@ -406,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:30:00.927Z",
+      "checkedAt": "2026-12-17T08:46:11.483Z",
       "error": null
     },
     "kinsta": {
-      "level": "maintenance",
+      "level": "degraded",
       "components": [
         {
           "name": "MyKinsta",
@@ -438,27 +438,27 @@
         },
         {
           "name": "Ashburn DC",
-          "level": "operational"
-        },
-        {
-          "name": "Jerusalem, Israel data center",
           "level": "maintenance"
         },
         {
-          "name": "London, United Kingdom data centers",
+          "name": "Bogotá, Colombia data center",
           "level": "maintenance"
         },
         {
-          "name": "Milan, Italy data centers",
+          "name": "Monterrey, Mexico data center",
           "level": "maintenance"
+        },
+        {
+          "name": "Singapore data centers",
+          "level": "degraded"
         }
       ],
       "incidents": [
-        "Maintenance: Maintenance in the London, UK data center",
-        "Maintenance: Maintenance in the Milan, Italy data center",
-        "Maintenance: Maintenance in the Jerusalem, Israel data center"
+        "SFTP/SSH connectivity issues on sites hosted in Singapore data center",
+        "Maintenance: Maintenance in the Monterrey, Mexico data center",
+        "Maintenance: Maintenance in the Ashburn, Virginia, US and Bogotá, Colombia data centers"
       ],
-      "checkedAt": "2026-12-17T02:30:01.107Z",
+      "checkedAt": "2026-12-17T08:46:11.629Z",
       "error": null
     },
     "cloudflare": {
@@ -508,7 +508,7 @@
       "incidents": [
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-17T02:30:01.160Z",
+      "checkedAt": "2026-12-17T08:46:11.806Z",
       "error": null
     },
     "aws": {
@@ -536,7 +536,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-17T02:30:01.330Z",
+      "checkedAt": "2026-12-17T08:46:11.827Z",
       "error": null
     }
   }
