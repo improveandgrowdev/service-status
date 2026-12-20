@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:36:35.976Z",
+  "generatedAt": "2026-12-20T21:46:12.132Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:33.331Z",
+      "checkedAt": "2026-12-20T21:46:08.792Z",
       "error": null
     },
     "claude": {
@@ -72,7 +72,7 @@
       "incidents": [
         "Some users unable to sign in with Apple on the Claude iOS app"
       ],
-      "checkedAt": "2026-12-19T20:36:33.375Z",
+      "checkedAt": "2026-12-20T21:46:08.859Z",
       "error": null
     },
     "google": {
@@ -112,7 +112,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:33.406Z",
+      "checkedAt": "2026-12-20T21:46:08.912Z",
       "error": null
     },
     "highlevel": {
@@ -160,7 +160,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:33.867Z",
+      "checkedAt": "2026-12-20T21:46:09.656Z",
       "error": null
     },
     "stape": {
@@ -188,7 +188,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:34.351Z",
+      "checkedAt": "2026-12-20T21:46:10.329Z",
       "error": null
     },
     "github": {
@@ -228,11 +228,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:34.501Z",
+      "checkedAt": "2026-12-20T21:46:10.358Z",
       "error": null
     },
     "vercel": {
-      "level": "operational",
+      "level": "outage",
       "components": [
         {
           "name": "Build & Deploy",
@@ -240,7 +240,7 @@
         },
         {
           "name": "CDN",
-          "level": "operational"
+          "level": "outage"
         },
         {
           "name": "Functions",
@@ -265,10 +265,28 @@
         {
           "name": "Dashboard",
           "level": "operational"
+        },
+        {
+          "name": "ARN1 - Stockholm, Sweden",
+          "level": "outage"
+        },
+        {
+          "name": "BOM1 - Mumbai, India",
+          "level": "outage"
+        },
+        {
+          "name": "CDG1 - Paris, France, Europe",
+          "level": "outage"
+        },
+        {
+          "name": "CLE1 - Cleveland, East US",
+          "level": "outage"
         }
       ],
-      "incidents": [],
-      "checkedAt": "2026-12-19T20:36:34.658Z",
+      "incidents": [
+        "Elevated CDN request and function errors"
+      ],
+      "checkedAt": "2026-12-20T21:46:10.415Z",
       "error": null
     },
     "neon": {
@@ -300,7 +318,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:34.708Z",
+      "checkedAt": "2026-12-20T21:46:10.476Z",
       "error": null
     },
     "windsor": {
@@ -316,7 +334,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:35.029Z",
+      "checkedAt": "2026-12-20T21:46:10.791Z",
       "error": null
     },
     "marker": {
@@ -344,7 +362,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:35.219Z",
+      "checkedAt": "2026-12-20T21:46:10.883Z",
       "error": null
     },
     "onepassword": {
@@ -368,7 +386,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:35.325Z",
+      "checkedAt": "2026-12-20T21:46:10.964Z",
       "error": null
     },
     "browserbase": {
@@ -396,7 +414,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:35.514Z",
+      "checkedAt": "2026-12-20T21:46:11.228Z",
       "error": null
     },
     "anchor": {
@@ -408,7 +426,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:35.624Z",
+      "checkedAt": "2026-12-20T21:46:11.744Z",
       "error": null
     },
     "kinsta": {
@@ -447,7 +465,7 @@
         "SFTP/SSH connectivity issues on sites hosted in Singapore data center",
         "SFTP/SSH connectivity issues on sites hosted in Ashburn data center"
       ],
-      "checkedAt": "2026-12-19T20:36:35.714Z",
+      "checkedAt": "2026-12-20T21:46:11.922Z",
       "error": null
     },
     "cloudflare": {
@@ -502,7 +520,7 @@
         "Incorrect geo location for some Cloudflare WARP users",
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-19T20:36:35.824Z",
+      "checkedAt": "2026-12-20T21:46:12.108Z",
       "error": null
     },
     "aws": {
@@ -530,7 +548,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-19T20:36:35.975Z",
+      "checkedAt": "2026-12-20T21:46:12.131Z",
       "error": null
     }
   }
