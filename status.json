@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:09:28.674Z",
+  "generatedAt": "2026-12-23T16:33:03.346Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:24.434Z",
+      "checkedAt": "2026-12-23T16:32:59.735Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:24.580Z",
+      "checkedAt": "2026-12-23T16:32:59.800Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:24.691Z",
+      "checkedAt": "2026-12-23T16:32:59.857Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:25.301Z",
+      "checkedAt": "2026-12-23T16:33:00.510Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:25.979Z",
+      "checkedAt": "2026-12-23T16:33:01.058Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:26.134Z",
+      "checkedAt": "2026-12-23T16:33:01.123Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:26.249Z",
+      "checkedAt": "2026-12-23T16:33:01.301Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:26.639Z",
+      "checkedAt": "2026-12-23T16:33:01.422Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:27.024Z",
+      "checkedAt": "2026-12-23T16:33:01.842Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:27.337Z",
+      "checkedAt": "2026-12-23T16:33:02.068Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:27.468Z",
+      "checkedAt": "2026-12-23T16:33:02.194Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:27.781Z",
+      "checkedAt": "2026-12-23T16:33:02.498Z",
       "error": null
     },
     "anchor": {
@@ -406,7 +406,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:28.010Z",
+      "checkedAt": "2026-12-23T16:33:02.724Z",
       "error": null
     },
     "kinsta": {
@@ -438,11 +438,7 @@
         },
         {
           "name": "Ashburn DC",
-          "level": "degraded"
-        },
-        {
-          "name": "Chicago, Illinois, US data center",
-          "level": "maintenance"
+          "level": "operational"
         },
         {
           "name": "Seoul, South Korea data centers",
@@ -450,11 +446,9 @@
         }
       ],
       "incidents": [
-        "SFTP/SSH connectivity issues on sites hosted in Seoul",
-        "SFTP/SSH connectivity issues on sites hosted in Ashburn data center",
-        "Maintenance: Maintenance in the Chicago, Illinois, US data center"
+        "SFTP/SSH connectivity issues on sites hosted in Seoul"
       ],
-      "checkedAt": "2026-12-23T09:09:28.133Z",
+      "checkedAt": "2026-12-23T16:33:02.924Z",
       "error": null
     },
     "cloudflare": {
@@ -509,7 +503,7 @@
         "Incorrect geo location for some Cloudflare WARP users",
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-23T09:09:28.329Z",
+      "checkedAt": "2026-12-23T16:33:03.144Z",
       "error": null
     },
     "aws": {
@@ -537,7 +531,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T09:09:28.673Z",
+      "checkedAt": "2026-12-23T16:33:03.345Z",
       "error": null
     }
   }
