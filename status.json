@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:33:03.346Z",
+  "generatedAt": "2026-12-24T01:44:07.633Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:32:59.735Z",
+      "checkedAt": "2026-12-24T01:44:02.735Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:32:59.800Z",
+      "checkedAt": "2026-12-24T01:44:02.862Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:32:59.857Z",
+      "checkedAt": "2026-12-24T01:44:02.947Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:00.510Z",
+      "checkedAt": "2026-12-24T01:44:03.644Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:01.058Z",
+      "checkedAt": "2026-12-24T01:44:04.450Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:01.123Z",
+      "checkedAt": "2026-12-24T01:44:04.657Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:01.301Z",
+      "checkedAt": "2026-12-24T01:44:04.841Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:01.422Z",
+      "checkedAt": "2026-12-24T01:44:05.096Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:01.842Z",
+      "checkedAt": "2026-12-24T01:44:05.522Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:02.068Z",
+      "checkedAt": "2026-12-24T01:44:05.893Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:02.194Z",
+      "checkedAt": "2026-12-24T01:44:06.082Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:02.498Z",
+      "checkedAt": "2026-12-24T01:44:06.548Z",
       "error": null
     },
     "anchor": {
@@ -406,11 +406,11 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:02.724Z",
+      "checkedAt": "2026-12-24T01:44:06.802Z",
       "error": null
     },
     "kinsta": {
-      "level": "degraded",
+      "level": "operational",
       "components": [
         {
           "name": "MyKinsta",
@@ -439,16 +439,10 @@
         {
           "name": "Ashburn DC",
           "level": "operational"
-        },
-        {
-          "name": "Seoul, South Korea data centers",
-          "level": "degraded"
         }
       ],
-      "incidents": [
-        "SFTP/SSH connectivity issues on sites hosted in Seoul"
-      ],
-      "checkedAt": "2026-12-23T16:33:02.924Z",
+      "incidents": [],
+      "checkedAt": "2026-12-24T01:44:07.066Z",
       "error": null
     },
     "cloudflare": {
@@ -503,7 +497,7 @@
         "Incorrect geo location for some Cloudflare WARP users",
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-23T16:33:03.144Z",
+      "checkedAt": "2026-12-24T01:44:07.247Z",
       "error": null
     },
     "aws": {
@@ -531,7 +525,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-23T16:33:03.345Z",
+      "checkedAt": "2026-12-24T01:44:07.632Z",
       "error": null
     }
   }
