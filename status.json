@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:33:58.799Z",
+  "generatedAt": "2026-12-30T02:54:28.649Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,7 +42,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:55.534Z",
+      "checkedAt": "2026-12-30T02:54:25.599Z",
       "error": null
     },
     "claude": {
@@ -70,7 +70,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:55.605Z",
+      "checkedAt": "2026-12-30T02:54:25.714Z",
       "error": null
     },
     "google": {
@@ -110,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:55.651Z",
+      "checkedAt": "2026-12-30T02:54:25.773Z",
       "error": null
     },
     "highlevel": {
@@ -158,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:56.224Z",
+      "checkedAt": "2026-12-30T02:54:26.205Z",
       "error": null
     },
     "stape": {
@@ -186,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:56.994Z",
+      "checkedAt": "2026-12-30T02:54:26.721Z",
       "error": null
     },
     "github": {
@@ -226,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:57.042Z",
+      "checkedAt": "2026-12-30T02:54:26.820Z",
       "error": null
     },
     "vercel": {
@@ -266,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:57.168Z",
+      "checkedAt": "2026-12-30T02:54:26.974Z",
       "error": null
     },
     "neon": {
@@ -298,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:57.246Z",
+      "checkedAt": "2026-12-30T02:54:27.060Z",
       "error": null
     },
     "windsor": {
@@ -314,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:57.615Z",
+      "checkedAt": "2026-12-30T02:54:27.381Z",
       "error": null
     },
     "marker": {
@@ -342,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:57.820Z",
+      "checkedAt": "2026-12-30T02:54:27.578Z",
       "error": null
     },
     "onepassword": {
@@ -366,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:57.939Z",
+      "checkedAt": "2026-12-30T02:54:27.739Z",
       "error": null
     },
     "browserbase": {
@@ -394,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:58.241Z",
+      "checkedAt": "2026-12-30T02:54:28.033Z",
       "error": null
     },
     "anchor": {
@@ -406,7 +406,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:58.303Z",
+      "checkedAt": "2026-12-30T02:54:28.222Z",
       "error": null
     },
     "kinsta": {
@@ -442,7 +442,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:58.411Z",
+      "checkedAt": "2026-12-30T02:54:28.364Z",
       "error": null
     },
     "cloudflare": {
@@ -489,15 +489,20 @@
           "level": "degraded"
         },
         {
+          "name": "R2",
+          "level": "degraded"
+        },
+        {
           "name": "WARP",
           "level": "degraded"
         }
       ],
       "incidents": [
+        "Errors on some R2 custom domains",
         "Incorrect geo location for some Cloudflare WARP users",
         "Changes to Cloudflare Workers are not producing Event Subscription events"
       ],
-      "checkedAt": "2026-12-26T10:33:58.575Z",
+      "checkedAt": "2026-12-30T02:54:28.501Z",
       "error": null
     },
     "aws": {
@@ -525,7 +530,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-26T10:33:58.798Z",
+      "checkedAt": "2026-12-30T02:54:28.648Z",
       "error": null
     }
   }
