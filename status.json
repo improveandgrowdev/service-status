@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:53:00.014Z",
+  "generatedAt": "2027-01-01T04:57:44.096Z",
   "services": {
     "clickup": {
       "level": "operational",
@@ -42,15 +42,15 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:56.182Z",
+      "checkedAt": "2027-01-01T04:57:40.091Z",
       "error": null
     },
     "claude": {
-      "level": "degraded",
+      "level": "operational",
       "components": [
         {
           "name": "claude.ai",
-          "level": "degraded"
+          "level": "operational"
         },
         {
           "name": "Console",
@@ -69,10 +69,8 @@
           "level": "operational"
         }
       ],
-      "incidents": [
-        "Some purchases in the Claude iOS app failed or were delayed"
-      ],
-      "checkedAt": "2026-12-31T18:52:56.300Z",
+      "incidents": [],
+      "checkedAt": "2027-01-01T04:57:40.237Z",
       "error": null
     },
     "google": {
@@ -112,7 +110,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:56.409Z",
+      "checkedAt": "2027-01-01T04:57:40.339Z",
       "error": null
     },
     "highlevel": {
@@ -160,7 +158,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:56.998Z",
+      "checkedAt": "2027-01-01T04:57:40.931Z",
       "error": null
     },
     "stape": {
@@ -188,7 +186,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:57.556Z",
+      "checkedAt": "2027-01-01T04:57:41.601Z",
       "error": null
     },
     "github": {
@@ -228,7 +226,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:57.663Z",
+      "checkedAt": "2027-01-01T04:57:41.738Z",
       "error": null
     },
     "vercel": {
@@ -268,7 +266,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:57.825Z",
+      "checkedAt": "2027-01-01T04:57:41.928Z",
       "error": null
     },
     "neon": {
@@ -300,7 +298,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:57.972Z",
+      "checkedAt": "2027-01-01T04:57:42.082Z",
       "error": null
     },
     "windsor": {
@@ -316,7 +314,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:58.388Z",
+      "checkedAt": "2027-01-01T04:57:42.443Z",
       "error": null
     },
     "marker": {
@@ -344,7 +342,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:58.700Z",
+      "checkedAt": "2027-01-01T04:57:42.766Z",
       "error": null
     },
     "onepassword": {
@@ -368,7 +366,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:58.886Z",
+      "checkedAt": "2027-01-01T04:57:42.903Z",
       "error": null
     },
     "browserbase": {
@@ -396,7 +394,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:59.187Z",
+      "checkedAt": "2027-01-01T04:57:43.217Z",
       "error": null
     },
     "anchor": {
@@ -408,7 +406,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:59.420Z",
+      "checkedAt": "2027-01-01T04:57:43.375Z",
       "error": null
     },
     "kinsta": {
@@ -444,7 +442,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:52:59.554Z",
+      "checkedAt": "2027-01-01T04:57:43.601Z",
       "error": null
     },
     "cloudflare": {
@@ -494,7 +492,7 @@
       "incidents": [
         "Incorrect geo location for some Cloudflare WARP users"
       ],
-      "checkedAt": "2026-12-31T18:52:59.752Z",
+      "checkedAt": "2027-01-01T04:57:43.819Z",
       "error": null
     },
     "aws": {
@@ -522,7 +520,7 @@
         }
       ],
       "incidents": [],
-      "checkedAt": "2026-12-31T18:53:00.013Z",
+      "checkedAt": "2027-01-01T04:57:44.096Z",
       "error": null
     }
   }
